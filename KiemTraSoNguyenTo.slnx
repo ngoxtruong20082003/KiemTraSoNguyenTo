@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../20SoNguyenTo/20SoNguyenTo.csproj" Id="0ded82a6-eb67-4046-9dc2-b7aaa3cc9e02" />
+  <Project Path="../UCLN/UCLN.csproj" Id="7d826f4d-d4b5-4eb9-afd2-6fe8ab980d26" />
+  <Project Path="KiemTraSoNguyenTo.csproj" />
+</Solution>
